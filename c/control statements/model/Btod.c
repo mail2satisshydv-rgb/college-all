@@ -1,0 +1,15 @@
+#include<stdio.h>
+int decimal(int n)
+{
+    if(n==0)
+    return 0;
+    return (n%10+2*decimal(n/10));
+}
+int main()
+{
+int n;
+printf("Enter the number");
+scanf("%d", &n);
+printf("its decimal is = %d", decimal(n));
+
+}

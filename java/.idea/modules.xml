@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Reverse/Reverse.iml" filepath="$PROJECT_DIR$/Reverse/Reverse.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Table/Table.iml" filepath="$PROJECT_DIR$/Table/Table.iml" />
+      <module fileurl="file://$PROJECT_DIR$/armstrong/armstrong.iml" filepath="$PROJECT_DIR$/armstrong/armstrong.iml" />
+      <module fileurl="file://$PROJECT_DIR$/average/average.iml" filepath="$PROJECT_DIR$/average/average.iml" />
+      <module fileurl="file://$PROJECT_DIR$/avg by class and object/avg by class and object.iml" filepath="$PROJECT_DIR$/avg by class and object/avg by class and object.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator/calculator.iml" filepath="$PROJECT_DIR$/calculator/calculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/class and object/class and object.iml" filepath="$PROJECT_DIR$/class and object/class and object.iml" />
+      <module fileurl="file://$PROJECT_DIR$/const1/const1.iml" filepath="$PROJECT_DIR$/const1/const1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/const2/const2.iml" filepath="$PROJECT_DIR$/const2/const2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/constructor/constructor.iml" filepath="$PROJECT_DIR$/constructor/constructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/copy/copy.iml" filepath="$PROJECT_DIR$/copy/copy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/even or odd/even or odd.iml" filepath="$PROJECT_DIR$/even or odd/even or odd.iml" />
+      <module fileurl="file://$PROJECT_DIR$/factorial/factorial.iml" filepath="$PROJECT_DIR$/factorial/factorial.iml" />
+      <module fileurl="file://$PROJECT_DIR$/fibonacci/fibonacci.iml" filepath="$PROJECT_DIR$/fibonacci/fibonacci.iml" />
+      <module fileurl="file://$PROJECT_DIR$/greater/greater.iml" filepath="$PROJECT_DIR$/greater/greater.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/java.iml" filepath="$PROJECT_DIR$/.idea/java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lab1/lab1.iml" filepath="$PROJECT_DIR$/lab1/lab1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lab2/lab2.iml" filepath="$PROJECT_DIR$/lab2/lab2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/leap year/leap year.iml" filepath="$PROJECT_DIR$/leap year/leap year.iml" />
+      <module fileurl="file://$PROJECT_DIR$/palindrome/palindrome.iml" filepath="$PROJECT_DIR$/palindrome/palindrome.iml" />
+      <module fileurl="file://$PROJECT_DIR$/prime no/prime no.iml" filepath="$PROJECT_DIR$/prime no/prime no.iml" />
+      <module fileurl="file://$PROJECT_DIR$/sod/sod.iml" filepath="$PROJECT_DIR$/sod/sod.iml" />
+      <module fileurl="file://$PROJECT_DIR$/swp/swp.iml" filepath="$PROJECT_DIR$/swp/swp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/try/try.iml" filepath="$PROJECT_DIR$/try/try.iml" />
+    </modules>
+  </component>
+</project>
